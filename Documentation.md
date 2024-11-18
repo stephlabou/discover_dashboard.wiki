@@ -1,1 +1,3 @@
 [Documentation for Discover](https://anngo-1.github.io/discover/) is a work in progress. Using this wiki to supplement.
+
+Get started instructions in [readme](https://github.com/stephlabou/discover_dashboard/tree/main) could use some work. Need to install Docker (include instructions); running app.py stalls use of terminal; `npm install` gets "npm not found", need to include instructions or link to install Node.js
