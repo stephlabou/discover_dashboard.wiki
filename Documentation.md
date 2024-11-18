@@ -4,13 +4,13 @@ Get started instructions in [readme](https://github.com/stephlabou/discover_dash
 
 Assuming running locally:
 
-Components return html
-using mantine for tags
-prop = properties
-component folder outside routes is all reusable component stuff; component stuff within routes sub folder is what is used for those routes (not reusable)
-tsx is the actual page
-wrapper specifies layout and doing API call to retrieve data
-filter wrapper = top of dashboard of filter presets
-pagination wrapper is works at the bottom
-wrappers have components that make API calls
-all components in app are just for display purposes, will be use GBQ to do calcs
+* components return html
+* using mantine for tags
+* prop = properties
+* component folder outside routes is all reusable component stuff; component stuff within routes sub folder is what is used for those routes (not reusable)
+* tsx is the actual page
+* wrapper specifies layout and doing API call to retrieve data
+* filter wrapper = top of dashboard of filter presets
+* pagination wrapper is works at the bottom
+* wrappers have components that make API calls
+* all components in app are just for display purposes, will be use GBQ to do calcs
